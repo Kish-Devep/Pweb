@@ -1,0 +1,37 @@
+.encabezado {
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    background-color: #040000;
+    margin: 15px;
+    padding: 23px;
+    border-radius: 25px;
+}
+
+.cuerpo {
+    color: #f3f3f3;
+    text-align: justify;
+    font-family: 'Times New Roman', serif;
+    font-size: 18px;
+    background-color: #ff0000ab;
+    margin: 15px;
+    padding: 23px;
+    border-radius: 25px;
+}
+
+.imagen {
+    background-image: url(../img/mi-imagen.jpg);
+    background-size: cover;
+    background-position: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    padding-top: 740px;
+    padding-left: 689px;
+    padding-right: 0px;
+    padding-bottom: 672px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
